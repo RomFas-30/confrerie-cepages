@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "soirees": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
