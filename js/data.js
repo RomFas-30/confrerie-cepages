@@ -1,1 +1,1 @@
-const WINES = [/* les 40 fiches existantes inchangées, suivies de 70 nouvelles fiches */];
+const WINES = [/* 40 fiches de b5c62c7 inchangées, suivies de 70 nouvelles fiches */];
