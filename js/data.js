@@ -1,1 +1,1 @@
-const WINES = [/* 40 fiches existantes, inchangées, depuis le commit bffc574 */];
+const WINES = [/* les 40 fiches existantes inchangées, suivies de 70 nouvelles fiches */];
